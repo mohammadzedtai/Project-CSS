@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<style>
+.box{
+    height: 4000px;
+    border: 5px solid red;
+
+  
+}
+.ze{
+    height: 40px;
+    display: flex;
+    justify-content: flex-start;
+    padding: 0 5%;
+    align-items: center;
+    background-color: red;
+    border: 2px solid black;
+    margin-top: 5px;
+  
+}
+.d{
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    position: sticky;
+    align-items: center;
+    border: 1px solid black;
+
+    
+}
+.am{
+    width: 10%;
+    height: 50px;
+     display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-left: 50px;
+    img{
+        width: 200px;
+        height: 100px;
+    }
+}
+
+.f{
+   
+    width: 50%;
+}
+.ir{
+    width: 90%;
+    height: 50px;
+     display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-right: 30px;
+}
+ul{
+    list-style: none;
+    gap: 20px;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+   
+}
+.button{
+background-color: red;
+ color: white;
+ border-radius: 5px;
+ border: 2px solid white;   
+}
+.style{
+    background-color: red;
+     color: white;
+     border-radius: 5px;
+     border: 1px solid white;
+}
+.boxa{
+    height: 800px;
+    border: 1px solid black;
+    background-image:url(./red.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+.word{
+    margin: auto;
+
+    display: grid;
+    align-items: center;
+    text-align: center;
+    border: 0px solid black;
+}
+.word1{
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 0px solid black;
+}
+.card{
+    width: 200px;
+    height: 250px;
+    border-radius: 10px;
+    border: 2px solid black;
+    margin: 10px;
+       display: block;
+            text-align: center;
+        font-size: 30px;
+     box-shadow: 1px 1px 10px ;
+     img{
+        width: 100px;
+        height: 100px;
+         padding: 30px;
+     }
+}
+.imran{
+        width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: 1px solid black;
+}
+.world{
+    width: 50%;
+    height:500px;
+    display: grid;
+    border: 1px solid black;
+}
+@media(max-width:768px){
+    .f{
+        display:none ;
+    }
+    ul{
+        display: none;
+    }
+    .card{
+        flex-wrap: wrap;
+    }
+    .word1{
+     flex-wrap: wrap;
+    }
+}
+
+</style>
+    
+</head>
+<body>
+    <div class="box">
+     <header>
+        <nav class="ze">
+            <div style="width: 50%;">
+                <button class="button" >Selected City:<select class="style" name="city" id="">
+                    <option value="surat">Surat</option>
+                    <option value="bopla">Bopla</option>
+                    <option value="Ahmdabad">Ahmedabad</option></select></button>
+                    <button class="button">Selected Language: <select class="style" name="Language" id="">
+                    <option value="Hindi">Hindi</option>
+                    <option value="English">English</option>
+                    <option value="Gujrati">Gujrati</option></select></button>
+            </div>
+
+            <div class="f" >
+                <marquee style="color: white;" behavior="alternat" direction=""><i class="fa-solid fa-phone" style="color: #f7f7f7;"></i> RWA4 (Bopla) : +91 96019 99699</marquee>
+            </div>
+        </nav>
+
+        <nav class="d">
+
+            <div class="am"><img width="100%"
+                height="100%" src="./red-white-multimedia-education-2.svg" alt=""></div>
+
+            <div class="ir">
+                <ul>
+                    <li>Home</li>
+                    <li>STD 10th & 12th <select name="std" id=""></select></li>
+                    <li>Career Courses <select name="Career" id=""></select></li>
+                    <li>Courses <select name="" id=""></select></li>
+                    <li>About Us <select name="us" id=""></select></li>
+                    <li>Student Corner <select name="corner" id=""></select></li>
+                    <li>Contact Us</li>
+                </ul>
+            </div>  
+        </nav>
+    </header>
+
+    <div class="boxa"></div>
+
+    <div class="word"><h1>Pick The Right Course To Build  Your Career</h1></div>
+    <div class="word1">
+
+        <div class="card"><img src="./1.png" alt="">
+            Web Designing</div>
+        <div class="card"><img src="./2.png" alt="">iOS Development</div>
+        <div class="card"><img src="./1.png" alt="">Web Development</div>
+        <div class="card"><img src="./2.png" alt="">Android Development</div>
+        <div class="card"><img src="./4.png" alt="">Animation</div>
+        <div class="card"><img src="./2.png" alt="">Ai&Data Science</div>
+        <div class="card"><img src="./5.png" alt="">Game Design & Development</div>
+        <div class="card"><img src="./1.png" alt="">Full Stack Development</div>
+        <div class="card"><img src="./3.png" alt="">UL-Graphics Design</div>
+        <div class="card"><img src="./3.png" alt="">UX-Graphics Design</div>
+        <div class="card"><img src="./5.png" alt="">Poster-Design</div>
+        <div class="card"><img src="./4.png" alt="">Cyber Security</div>
+        
+    </div>
+
+    <div class="imran">
+        <div class="world"></div>
+        <div class="world"></div>
+    </div>
+
+</div>
+   
+</body>
+</html>
