@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        .boxz{
+            width: 1500px;
+            height: 2000px;
+            border: 10px solid black;
+        }
+        .boxe{
+            width: 1490px;
+            height: 600px;
+            background-color: rgba(52, 48, 48, 0.848);
+        }
+
+        .boxd{
+            width: 1300px;
+            margin: auto;
+            height: 400px;
+            display: flex;
+            background-color: yellow;
+        }
+        h1{
+            justify-content: center;
+            color: aliceblue;
+            display: flex;
+            font-size: 45px;
+        }
+        .word{
+            margin: 40px;
+            font-size: 30px;
+            font-weight: 100px;
+            color: white;
+            
+        }
+        .text{            
+            background-color:antiquewhite;
+            height: 100px;
+            width: 100px;
+          display: flex;
+          justify-content: center;
+            
+            border: 2px solid black;
+        }
+         .box1{
+            background-color: antiquewhite;
+            flex-basis: auto;           
+
+        }
+        .box2{
+            background-color: antiquewhite;
+            flex-basis: 20px;
+        }
+        .box3{
+            background-color: antiquewhite;
+            flex-basis: 30%;
+
+        }
+
+         .boxsa{ 
+            margin-top: 20px;
+            width: 1490px;
+            height: 600px;
+            background-color: rgba(52, 48, 48, 0.848);
+        }
+
+        .boxhi{
+            width: 1300px;
+            margin: auto;
+            height: 330px;
+            display: flex;
+            background-color: yellow;
+        }
+                .box1a{
+            background-color: antiquewhite;
+            flex-grow: auto;           
+
+        }
+        .box2a{
+            background-color: antiquewhite;
+            flex-grow: 1;
+        }
+        .box3a{
+            background-color: antiquewhite;
+            flex-grow: 2;
+
+        }
+
+                 .boxla{ 
+            margin-top: 20px;
+            width: 1490px;
+            height: 600px;
+            background-color: rgba(52, 48, 48, 0.848);
+        }
+
+        .boxh{
+            width: 1300px;
+            margin: auto;
+            height: 330px;
+            display: flex;
+            background-color: yellow;
+        }
+                .box1b{
+            background-color: antiquewhite;
+            flex-shrink: 0;           
+
+        }
+        .box2b{
+            background-color: antiquewhite;
+            flex-shrink: 1;
+        }
+        .box3b{
+            background-color: antiquewhite;
+            flex-shrink: 2;
+
+        }
+
+          .boxsm{ 
+            margin-top: 20px;
+            width: 1490px;
+            height: 600px;
+            background-color: rgba(52, 48, 48, 0.848);
+        }
+
+        .boxms{
+            width: 1300px;
+            margin: auto;
+            height: 330px;
+            display: flex;
+            background-color: yellow;
+        }
+                        .box1c{
+            background-color: antiquewhite;
+            order: 0;           
+
+        }
+        .box2c{
+            background-color: antiquewhite;
+            order: 1;
+        }
+        .box3c{
+            background-color: antiquewhite;
+            order: 16;
+
+        }     
+        .box4c{
+            background-color: antiquewhite;
+            order:2;
+
+        }         
+        .boxba{ 
+            margin-top: 20px;
+            width: 1490px;
+            height: 600px;
+            background-color: rgba(52, 48, 48, 0.848);
+        }
+
+        .boxab{
+            width: 1300px;
+            margin: auto;
+            height: 330px;
+            display: flex;
+            background-color: yellow;
+        }
+                        .box1d{
+            background-color: antiquewhite;
+            align-self: flex-start;           
+
+        }
+        .box2d{
+            background-color: antiquewhite;
+            align-self: flex-start;
+        }
+        .box3d{
+            background-color: antiquewhite;
+            align-self: flex-start;
+
+        }         
+
+         .boxim{ 
+            margin-top: 20px;
+            width: 1490px;
+            height: 600px;
+            background-color: rgba(52, 48, 48, 0.848);
+        }
+
+        .boxmi{
+            width: 1300px;
+            margin: auto;
+            height: 330px;
+            display: flex;
+            background-color: yellow;
+        }
+                        .box1e{
+            background-color: antiquewhite;
+            align-self: flex-end;           
+
+        }
+        .box2e{
+            background-color: antiquewhite;
+
+        }
+        .box3e{
+            background-color: antiquewhite;
+            align-self: flex-end;
+
+        }         
+
+
+        .boxmah{ 
+            margin-top: 20px;
+            width: 1490px;
+            height: 600px;
+            background-color: rgba(52, 48, 48, 0.848);
+        }
+
+        .boxham{
+            width: 1300px;
+            margin: auto;
+            height: 330px;
+            display: flex;
+            background-color: yellow;
+        }
+                        .box1f{
+            background-color: antiquewhite;
+                
+
+        }
+        .box2f{
+            background-color: antiquewhite;
+           align-self: center;
+        }
+        .box3f{
+            background-color: antiquewhite;
+  
+
+        }         
+
+         .boxami{ 
+            margin-top: 20px;
+            width: 1490px;
+            height: 600px;
+            background-color: rgba(52, 48, 48, 0.848);
+        }
+
+        .boxima{
+            width: 1300px;
+            margin: auto;
+            height: 330px;
+            display: flex;
+            background-color: yellow;
+        }
+                        .box1g{
+            background-color: antiquewhite;
+                align-self: stretch;
+        }
+        .box2g{
+            background-color: antiquewhite;
+        }
+        .box3g{
+            background-color: antiquewhite;
+            align-self: stretch;
+        }         
+
+
+         .boxra{ 
+            margin-top: 20px;
+            width: 1490px;
+            height: 600px;
+            background-color: rgba(52, 48, 48, 0.848);
+        }
+
+        .boxar{
+            width: 1300px;
+            margin: auto;
+            height: 330px;
+            display: flex;
+            background-color: yellow;
+        }
+                        .box1h{
+            background-color: antiquewhite;
+                align-self: baseline;
+        }
+        .box2h{
+            background-color: antiquewhite;
+           align-self: baseline;
+        }
+        .box3h{
+            background-color: antiquewhite;
+  align-self: baseline;
+
+        }         
+
+    </style>
+</head>
+<body>
+    <div class="boxz">
+        <div class="boxe"><h1>Display:FLex(Child property)FLex-Basis</h1>
+           <div class="word"><ul>
+                <li>The flex basis css property sets the inifol  main size of a flex items .it sets the size of the content box  unless otherwise self with box-size.</li>
+            </ul>
+</div>
+            <div class="boxd">
+
+
+
+                 <div class="text box1">Flex-basis auto</div>
+                 <div class="text box2">flex-basis ..20px</div>
+                  <div class="text box3">flex-basis:30%</div>
+                   
+
+            </div>
+        </div>
+
+        <div class="boxsa"><h1>Display:FLex(Child property)FLex-Grow</h1>
+           <div class="word"><ul>
+                <li>The flex basis css property sets the inifol  main size of a flex items .it sets the size of the content box  unless otherwise self with box-sizing.</li>
+                <li>When the flex-container's main size the flex grow factor, Which specifles how much of the flex containjvgnfijeoijgkjiojjmkfmnvrfnjvmypa-[ufoimjnnuhvunhfnnyuvbh rh.</li>
+            </ul>
+</div>
+            <div class="boxhi">
+
+
+
+                 <div class="text box1a">Flex-grow: auto;</div>
+                 <div class="text box2a">flex-grow: 1;</div>
+                  <div class="text box3a">flex-grow: 2;</div>
+                   
+
+            </div>
+        </div>
+
+
+                <div class="boxla"><h1>Display:FLex(Child property)flex-shrink</h1>
+           <div class="word"><ul>
+                <li>The flex basis css property sets the inifol  main size of a flex items .it sets the size of the content box  unless otherwise self with box-sizing.</li>
+                <li>When the flex-container's main size the flex grow factor, Which specifles how much of the flex containjvgnfijeoijgkjiojjmkfmnvrfnjvmypa-[ufoimjnnuhvunhfnnyuvbh rh.</li>
+            </ul>
+</div>
+            <div class="boxh">
+
+
+
+                 <div class="text box1b">flex-shrink: auto;</div>
+                 <div class="text box2b">flex-shrink: 1;</div>
+                  <div class="text box3b">flex-shrink: 2;</div>
+                  <div class="text box1b">1</div>
+                 <div class="text box2b">2</div>
+                  <div class="text box1b">3</div>
+                 <div class="text box2b">4</div> 
+                 <div class="text box1b">5</div>
+                 <div class="text box2b">6</div> 
+                 <div class="text box1b">7</div>
+                 <div class="text box2b">8</div>
+                  <div class="text box1b">9</div>
+                 <div class="text box2b">10</div> 
+                 <div class="text box1b">11</div>
+                 <div class="text box2b">12</div> 
+                 <div class="text box1b">13</div>
+                 <div class="text box2b">14</div>
+
+
+            </div>
+        </div>
+
+
+          <div class="boxsm"><h1>Display:FLex(Child property)flex-order</h1>
+           <div class="word"><ul>
+                <li>The flex basis css property sets the inifol  main size of a flex items .it sets the size of the content box  unless otherwise self with box-sizing.</li>
+                <li>When the flex-container's main size the flex grow factor, Which specifles how much of the flex containjvgnfijeoijgkjiojjmkfmnvrfnjvmypa-[ufoimjnnuhvunhfnnyuvbh rh.</li>
+            </ul>
+</div>
+            <div class="boxms">
+
+
+
+                 <div class="text box1c">order:0;</div>
+                 <div class="text box2c">order:2;</div>
+                 <div class=" text box3c ">order:1;</div>
+                 <div class="text box4c">1</div>
+                 <div class="text box4c">2</div>
+                  <div class="text box4c">3</div>
+                 <div class="text box4c">4</div> 
+                 <div class="text box4c">5</div>
+                 <div class="text box4c">6</div> 
+                 <div class="text box4c">7</div>
+                 <div class="text box4c">8</div>
+                  <div class="text box4c">9</div>
+                 <div class="text box4c">10</div> 
+                 <div class="text box4c">11</div>
+                 <div class="text box4c">12</div> 
+                 <div class="text box4c">13</div>
+                 <div class="text box4c">14</div>
+
+
+
+            </div>
+        </div>
+
+        
+         <div class="boxba"><h1>Display:FLex(Child property)align-self:flex-start;</h1>
+           <div class="word"><ul>
+                <li>The flex basis css property sets the inifol  main size of a flex items .it sets the size of the content box  unless otherwise self with box-sizing.</li>
+                <li>When the flex-container's main size the flex grow factor, Which specifles how much of the flex containjvgnfijeoijgkjiojjmkfmnvrfnjvmypa-[ufoimjnnuhvunhfnnyuvbh rh.</li>
+            </ul>
+</div>
+            <div class="boxab">
+
+
+
+                 <div class="text box1d">1</div>
+                 <div class="text box2d">align-self: flex-start;</div>
+                  <div class="text box3d">align-self: flex-start;</div>
+              
+
+            </div>
+        </div>
+
+         <div class="boxim"><h1>Display:FLex(Child property)align-self:flex-end;</h1>
+           <div class="word"><ul>
+                <li>The flex basis css property sets the inifol  main size of a flex items .it sets the size of the content box  unless otherwise self with box-sizing.</li>
+                <li>When the flex-container's main size the flex grow factor, Which specifles how much of the flex containjvgnfijeoijgkjiojjmkfmnvrfnjvmypa-[ufoimjnnuhvunhfnnyuvbh rh.</li>
+            </ul>
+</div>
+            <div class="boxmi">
+
+
+
+                 <div class="text box1e">align-self: flex-end;</div>
+                 <div class="text box2e">2</div>
+                  <div class="text box3e">align-self: flex-end;</div>
+              
+
+            </div>
+        </div>
+
+            <div class="boxmah"><h1>Display:FLex(Child property)align-self:center;</h1>
+           <div class="word"><ul>
+                <li>The flex basis css property sets the inifol  main size of a flex items .it sets the size of the content box  unless otherwise self with box-sizing.</li>
+                <li>When the flex-container's main size the flex grow factor, Which specifles how much of the flex containjvgnfijeoijgkjiojjmkfmnvrfnjvmypa-[ufoimjnnuhvunhfnnyuvbh rh.</li>
+            </ul>
+</div>
+            <div class="boxham">
+
+
+
+                 <div class="text box1f">1</div>
+                 <div class="text box2f">align-self:center</div>
+                  <div class="text box3f">3</div>
+              
+
+            </div>
+        </div>
+        
+
+          <div class="boxami"><h1>Display:FLex(Child property)align-self:stretch;</h1>
+           <div class="word"><ul>
+                <li>The flex basis css property sets the inifol  main size of a flex items .it sets the size of the content box  unless otherwise self with box-sizing.</li>
+                <li>When the flex-container's main size the flex grow factor, Which specifles how much of the flex containjvgnfijeoijgkjiojjmkfmnvrfnjvmypa-[ufoimjnnuhvunhfnnyuvbh rh.</li>
+            </ul>
+</div>
+            <div class="boxima">
+
+
+
+                 <div class="text box1g">align-self: stretch;</div>
+                 <div class="text box2g">2</div>
+                  <div class="text box3g">align-self:stretch;</div>
+              
+
+            </div>
+        </div>
+
+        <div class="boxra"><h1>Display:FLex(Child property)align-self:baseline;</h1>
+           <div class="word"><ul>
+                <li>The flex basis css property sets the inifol  main size of a flex items .it sets the size of the content box  unless otherwise self with box-sizing.</li>
+                <li>When the flex-container's main size the flex grow factor, Which specifles how much of the flex containjvgnfijeoijgkjiojjmkfmnvrfnjvmypa-[ufoimjnnuhvunhfnnyuvbh rh.</li>
+            </ul>
+</div>
+            <div class="boxar">
+
+
+                 <div class="text box1h">align-self:baseline</div>
+                 <div class="text box2h">2</div>
+                  <div class="text box3h">3</div>
+              
+
+            </div>
+        </div>
+        
+
+
+
+
+
+    </div>
+</body>
+</html>

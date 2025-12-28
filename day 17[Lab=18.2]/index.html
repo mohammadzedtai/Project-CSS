@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<style>
+    *{
+          margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .border{
+        width: 100%;
+        height: 800px;
+        border: 5px solid black;
+        margin: 10px;
+
+    }
+    h1{
+        height: 50px;
+        margin: 20px 30px 0px;
+        display: flex;
+        justify-content: left;
+        font-size: 30px;
+        align-items: center;
+    }
+    .text{
+         display: flex;
+         align-items: center;
+         justify-content: center;
+         height: 50px;
+         background-color:rgb(228, 217, 217);
+         width: 150px;
+         margin:20px 0 0 70px;
+         border:1px solid black ;
+    }
+    .container{
+         display: grid;
+         grid-template-columns: auto auto auto auto;
+
+        
+    }
+    .card{
+     width: 300px;
+     height: 400px;
+     display: flex;
+     margin: 30px 50px;
+     background-attachment: fixed;
+     display: inline-block;
+
+
+    }
+    h2{
+    font-size: 20px;
+    margin-left: 30px;
+    }
+    .ifahila{
+        font-weight: normal;
+    font-size: 15px;
+    margin-left: 30px;
+    color:rgb(149, 161, 171);
+    }
+     .afsa{
+        margin-left: 10px;
+        color: purple;
+        text-decoration: underline;
+
+    }
+@media (max-width:576px) {
+    .container{
+       display: grid;
+       grid-template-columns: auto;   
+    }
+}
+@media (max-width:768px) and (min-width:576px) {
+    .container{
+       display: grid;
+       grid-template-columns: auto auto;
+          
+    }
+}
+@media (max-width:1200px) and (min-width:992px) {
+    .container{
+       display: grid;
+       grid-template-columns: auto auto auto;
+          
+    }
+}
+@media (max-width:1400px) and (min-width:1200px) {
+    .container{
+       display: grid;
+       grid-template-columns: auto auto auto auto;
+          
+    }
+}
+@media (min-width:1400px) {
+    .container{
+       display: grid;
+       grid-template-columns: auto auto auto auto auto;
+          
+    }
+}
+.zed{
+    color: black;
+    font-size: 20px;
+    margin-left: 30px;
+    
+}
+.im{
+    text-decoration: line-through;
+    display: inline;
+    margin-left: 10px;
+    
+}
+p{
+    color: #653d03;
+    margin-left: 30px;
+    font-size: 20px;
+    font-weight: bold;
+}
+</style>
+</head>
+<body>
+    <div class="border">
+
+        <header> <h1>Responsive Design students also learn</h1></header>
+<section class="container">
+<div class="text">CSS</div>
+<div class="text">Sass</div> 
+<div class="text">HTML</div>
+<div class="text">Front End Web Development</div>
+<div class="text">CSS Grid</div>
+<div class="text">Web Design</div>
+<div class="text">Bootstrap</div>
+<div class="text">CSS Flexbox</div>
+<div class="text">JavaScript</div>
+<div class="text">WEb Development</div>
+</section>
+<div><h1>Top courses in Responsive Design and<p class="afsa">CSS</p></h1></div>
+  
+   <div class="card"><img height="200px" width="300px"   src="./imag/download.jpg" alt=""><h2>Advanced CSS and Sass: Flexbox,Grid,Animations and More!</h2><p class=" ifahila">jonas Schmedtmann</p><p style="display: inline;">4.7</p><i class="fa-solid fa-star" style="color: #eb9114;margin-left: 5px;"></i><i class="fa-solid fa-star" style="color: #eb9114;"></i><i class="fa-solid fa-star" style="color: #eb9114;"></i><i class="fa-solid fa-star" style="color: #eb9114;"></i><i class="fa-solid fa-star-half" style="color: #eb9114;"></i>
+    <p style="display: inline; margin-left: 0px; color: rgba(71, 68, 64, 0.701);">
+(45,499)</p><div class="zed"><i class="fa-solid fa-indian-rupee-sign"></i>549<p class="im"><i class="fa-solid fa-indian-rupee-sign"></i>3,209</p>
+</div><button style="color:white;margin:10px 30px ; background-color: blue;"><i class="fa-solid fa-circle-check" style="color: #ffffff;"></i>Premium</button><button style="background-color: rgb(47, 255, 141); color: rgba(2, 72, 2, 0.959);">Bestseller</button></div>
+
+   <div class="card"><img height="200px" width="300px" src="./imag/download (1).jpg" alt=""><h2>Learn HTML and CSS in 7 Days| Web Developer Bootcamp</h2><p class=" ifahila">Fabian & Pavel Coding2G0</p><p style="display: inline;">4.7</p><i class="fa-solid fa-star" style="color: #eb9114;margin-left: 5px;"></i><i class="fa-solid fa-star" style="color: #eb9114;"></i><i class="fa-solid fa-star" style="color: #eb9114;"></i><i class="fa-solid fa-star" style="color: #eb9114;"></i><i class="fa-solid fa-star-half" style="color: #eb9114;"></i>
+    <p style="display: inline; margin-left: 0px; color: rgba(71, 68, 64, 0.701);">
+(499)</p><div class="zed"><i class="fa-solid fa-indian-rupee-sign"></i>519<p class="im"><i class="fa-solid fa-indian-rupee-sign"></i>799</p>
+</div><button style="color:rgb(164, 97, 3);margin:10px 30px ; background-color: rgba(217, 165, 123, 0.689);">Highest Rated</button></div>
+
+   <div class="card"><img height="200px" width="300px"  src="./imag/download (2).jpg" alt=""><h2>REsponsive Web Design Essentials-HTML5 CSS3 Bootstrap</h2><p class=" ifahila">Daniel Walter Scott</p><p style="display: inline;">4.8</p><i class="fa-solid fa-star" style="color: #eb9114;margin-left: 5px;"></i><i class="fa-solid fa-star" style="color: #eb9114;"></i><i class="fa-solid fa-star" style="color: #eb9114;"></i><i class="fa-solid fa-star" style="color: #eb9114;"></i><i class="fa-solid fa-star-half" style="color: #eb9114;"></i>
+    <p style="display: inline; margin-left: 0px; color: rgba(71, 68, 64, 0.701);">
+(6,407)</p><div class="zed"><i class="fa-solid fa-indian-rupee-sign"></i>699<p class="im"><i class="fa-solid fa-indian-rupee-sign"></i>4,109</p>
+</div><button style="color:white;margin:10px 30px ; background-color: blue;"><i class="fa-solid fa-circle-check" style="color: #ffffff;"></i>Premium</button><button style="background-color: rgb(47, 255, 141); color: rgba(2, 72, 2, 0.959);">Bestseller</button></div>
+
+   <div class="card"><img width="300px" height="230px" src="./imag/download (3).jpg" alt=""><h2>The complete CSS Flexbox Guide With a Complete Project 2025</h2><p class=" ifahila">Ahmed Sadek</p><p style="display: inline;">4.7</p><i class="fa-solid fa-star" style="color: #eb9114;margin-left: 5px;"></i><i class="fa-solid fa-star" style="color: #eb9114;"></i><i class="fa-solid fa-star" style="color: #eb9114;"></i><i class="fa-solid fa-star" style="color: #eb9114;"></i><i class="fa-solid fa-star-half" style="color: #eb9114;"></i>
+    <p style="display: inline; margin-left: 0px; color: rgba(71, 68, 64, 0.701);">
+(365)</p><div class="zed"><i class="fa-solid fa-indian-rupee-sign"></i>569<p class="im"><i class="fa-solid fa-indian-rupee-sign"></i>3,019</p>
+</div></div>
+</div>
+</body>
+</html>

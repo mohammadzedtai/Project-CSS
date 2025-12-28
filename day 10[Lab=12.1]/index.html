@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        .container{
+            width: 1600px;
+            height: 2000px;
+            overflow: scroll;
+            border: 10px solid black;
+        }
+        h1{
+            align-content: center;
+            display: flex;
+            margin: 30px;
+            justify-content: center;
+            font-size: 35px;
+            color: white;
+        }        
+        .font1{
+            font-size: 25px;
+            color: white;
+            margin: 30px;
+
+        }
+        .box{
+            width: 1490px;
+            height: 600px;
+            border: 2px solid black;
+            background-color:rgba(43, 39, 39, 0.772);
+        }
+        .boxa{
+             width: 1400px;
+            height: 400px;
+            display: flex;
+            margin: auto;
+            flex-direction: row;
+            justify-items: center;
+            background-color:yellow;
+        }
+        .text{
+             border: 1px solid burlywood;
+                background-color: antiquewhite;
+                display: flex;
+                height: 100px;
+                width: 100px;
+                color: black;
+                 font-size: 30px;
+                 justify-content: center;
+                align-items:center;
+        }
+        .boxp{
+            margin-top: 20px;
+            width: 1490px;
+            height: 800px;
+            border: 2px solid black;
+            background-color:rgba(43, 39, 39, 0.772);
+        }
+        .boxb{
+             width: 1400px;
+            height: 400px;
+            display: flex;
+            flex-wrap:nowrap;
+            margin: auto;
+            background-color:yellow;
+        }
+        .boxc{
+            width: 1490px;
+            height: 570px;
+            margin-top: 20px;
+            border: 2px solid black;
+            background-color:rgba(43, 39, 39, 0.772);
+        }
+        .boxd{
+             width: 1400px;
+            height: 400px;
+            display: flex;
+            flex-wrap: wrap;
+            margin:auto;
+            background-color:yellow;
+        }
+        
+        .boxe{
+            width: 1490px;
+            height: 600px;
+            margin-top: 20px;
+            border: 2px solid black;
+            background-color:rgba(43, 39, 39, 0.772);
+        }
+        .boxf{
+             width: 1400px;
+            height: 430px;
+            display: flex;
+            flex-wrap: wrap-reverse;
+            margin:auto;
+            background-color:yellow;
+        }
+        
+        .boxz{
+            margin-top: 20px;
+            width: 1490px;
+            height: 860px;
+            border: 2px solid black;
+            background-color:rgba(43, 39, 39, 0.772);
+        }
+        .boxy{
+             width: 1400px;
+            height: 400px;
+            display: flex;
+            flex-wrap:nowrap;
+            margin:auto;
+            background-color:yellow;
+        }
+
+         .box1a{
+            width: 1490px;
+            height: 470px;
+            margin-top: 20px;
+            border: 2px solid black;
+            background-color:rgba(43, 39, 39, 0.772);
+        }
+        .box2b{
+             width: 1400px;
+            height: 300px;
+            display:flex;
+            flex-flow: column wrap;
+            margin:auto;
+            background-color:yellow;
+        }
+
+        .box1c{
+            width: 1490px;
+            height: 470px;
+            margin-top: 20px;
+            border: 2px solid black;
+            background-color:rgba(43, 39, 39, 0.772);
+        }
+        .box2d{
+             width: 1400px;
+            height: 300px;
+            display:flex;
+            flex-flow: row-reverse;
+            margin:auto;
+            background-color:yellow;
+        }
+
+        .box1e{
+            width: 1490px;
+            height: 470px;
+            margin-top: 20px;
+            border: 2px solid black;
+            background-color:rgba(43, 39, 39, 0.772);
+        }
+        .box2f{
+             width: 1400px;
+            height: 300px;
+            display:flex;
+            flex-flow:wrap column-reverse ;
+            margin:auto;
+            background-color:yellow;
+        }
+
+        .boxg{
+            margin-top: 20px;
+            width: 1490px;
+            height:890px;
+            border: 2px solid black;
+            background-color:rgba(43, 39, 39, 0.772);
+        }
+        .boxh{
+             width: 1400px;
+            height: 400px;
+            display: flex;
+            flex-flow: row wrap;
+            margin:auto;
+            background-color:yellow;
+        }
+
+         .box1i{
+            margin-top: 20px;
+            width: 1490px;
+            height:600px;
+            border: 2px solid black;
+            background-color:rgba(43, 39, 39, 0.772);
+        }
+        .box1j{
+             width: 1400px;
+            height: 400px;
+            display: flex;
+            flex-flow: row wrap-reverse;
+            margin:auto;
+            background-color:yellow;
+        }
+
+         .box2i{
+            margin-top: 20px;
+            width: 1490px;
+            height:600px;
+            border: 2px solid black;
+            background-color:rgba(43, 39, 39, 0.772);
+        }
+        .box2j{
+             width: 1400px;
+            height: 400px;
+            display: flex;
+            flex-flow: row nowrap;
+            margin:auto;
+            background-color:yellow;
+        }
+
+         .box3i{
+            margin-top: 20px;
+            width: 1490px;
+            height:600px;
+            border: 2px solid black;
+            background-color:rgba(43, 39, 39, 0.772);
+        }
+        .box3j{
+             width: 1400px;
+            height: 400px;
+            display: flex;
+            flex-flow: column wrap;
+            margin:auto;
+            background-color:yellow;
+        }
+
+         .box4i{
+            margin-top: 20px;
+            width: 1490px;
+            height:600px;
+            border: 2px solid black;
+            background-color:rgba(43, 39, 39, 0.772);
+        }
+        .box4j{
+             width: 1400px;
+            height: 400px;
+            display: flex;
+            flex-flow: column wrap-reverse;
+            margin:auto;
+            background-color:yellow;
+        }
+
+        .box5i{
+            margin-top: 20px;
+            width: 1490px;
+            height:600px;
+            border: 2px solid black;
+            background-color:rgba(43, 39, 39, 0.772);
+        }
+        .box5j{
+             width: 1400px;
+            height: 400px;
+           
+            flex-flow:column nowrap ;
+            margin:auto;
+            background-color:yellow;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+            <div class="box">
+                <h1>Display:Flex</h1>
+                <div class="font1">Flexbox is shprt for the Flexible box Layout Module.Flexbox is a layout Methood for arranging items in rows or colums.Flexbox makes it easier to design a flexible respohnsilve layout structure,without using float or positioning</div>
+                <div class="boxa">
+                    <div class="box1  text">1</div>
+                    <div class="box2 text">2</div>
+                    <div class="box3 text">3</div>
+                    <div class="box4 text">4</div>
+                </div></div>
+
+                 <div class="boxp">
+                <h1>Display:flex,Flex-wrap</h1>
+                <div class="font1">
+                    <ul>
+                     <li>The flex-warp Property specifies whether The flex itemes should warp or nor,if there is not enough room for them on one flex line.</li>
+                    <li>the flex-warp property can have one of the following values;</li> </ul>
+                      <ul> 
+                        <li>nowarp</li>
+                    <li>warp</li>
+                    <li>wrap-reverse</li>
+                      </ul>  
+                </div>
+               
+          
+             <h1>Display:flex,Flex-wrap:no-warp</h1> 
+             <div class="font1"><ul>
+             <li>The nowarp value specifies that the flex items will not warp</li></ul></div>
+             
+             
+                <div class="boxb">
+                    <div class="box1 text">1</div>
+                    <div class="box2 text">2</div>
+                    <div class="box3 text">3</div>
+                    <div class="box4 text">4</div>
+                    <div class="box1 text">5</div>
+                    <div class="box2 text">6</div>
+                    <div class="box3 text">7</div>
+                    <div class="box4 text">8</div>
+                    <div class="box1 text">9</div>
+                    <div class="box2 text">10</div>
+                    <div class="box3 text">11</div>
+                    <div class="box4 text">12</div>
+                    <div class="box1 text">13</div>
+
+                </div>
+            </div>
+
+
+              <div class="boxc">
+                <h1>Display:Flex,Flex-Warp:warp</h1>
+                <div class="font1">
+                    <ul><li>The warp value specifies that the flex items will warp.</li></ul>
+                </div>
+                
+                <div class="boxd">
+                    <div class="box1  text">1</div>
+                    <div class="box2 text">2</div>
+                    <div class="box3 text">3</div>
+                    <div class="box4 text">4</div>
+                    <div class="box1  text">5</div>
+                    <div class="box2 text">6</div>
+                    <div class="box3 text">7</div>
+                    <div class="box4 text">8</div>
+                    <div class="box1  text">9</div>
+                    <div class="box2 text">10</div>
+                    <div class="box3 text">11</div>
+                    <div class="box4 text">12</div>
+                    <div class="box1  text">13</div>
+                    <div class="box2 text">14</div>
+                    <div class="box3 text">15</div>
+                    <div class="box4 text">16</div>
+                </div></div>
+
+                <div class="boxe">
+                <h1>Display:Flex,Flex-Warp:warp-reverse</h1>
+                <div class="font1"><ul>
+                     <li>The warp-reverse value specifies that the flex items will warp.</li>
+                </ul></div>
+               
+                <div class="boxf">
+                    <div class="box1  text">1</div>
+                    <div class="box2 text">2</div>
+                    <div class="box3 text">3</div>
+                    <div class="box4 text">4</div>
+                    <div class="box1  text">5</div>
+                    <div class="box2 text">6</div>
+                    <div class="box3 text">7</div>
+                    <div class="box4 text">8</div>
+                    <div class="box1  text">9</div>
+                    <div class="box2 text">10</div>
+                    <div class="box3 text">11</div>
+                    <div class="box4 text">12</div>
+                    <div class="box1  text">13</div>
+                    <div class="box2 text">14</div>
+                    <div class="box3 text">15</div>
+                    <div class="box4 text">16</div>
+                </div></div>
+
+
+                <div class="boxz">
+                <h1>Display:flex,Flex-Direction</h1>
+                <div class="font1">
+                     <ul>
+                     <li>The flex-direction Property specifies The display-direction of flex items in the flex container.</li>
+                    <li>the flex-direction property can have one of the following values;</li> </ul>
+                  <ul class="font1">  <li>row</li>
+                    <li>column</li>
+                    <li>row-column</li>
+                    <li>column-reverse</li></ul> 
+                </div>
+               
+             <h1>Display:flex,Flex-Direction:row</h1> 
+             <div class="font1">
+                  <ul>
+             <li>The row value is the default value,and it display thr flex items horizontally</li></ul>
+             </div>
+           
+                <div class="boxy">
+                    <div class="box1 text">1</div>
+                    <div class="box2 text">2</div>
+                    <div class="box3 text">3</div>
+                    <div class="box4 text">4</div>
+                    <div class="box1 text">5</div>
+                    <div class="box2 text">6</div>
+                    <div class="box3 text">7</div>
+                    <div class="box4 text">8</div>
+                    <div class="box1 text">9</div>
+                    <div class="box2 text">10</div>
+                    <div class="box3 text">11</div>
+                    <div class="box4 text">12</div>
+                    <div class="box1 text">13</div>
+
+                </div>
+            </div>
+
+            <div class="box1a">
+                <h1>Display:Flex,Flex-Direction:column</h1>
+                <div class="font1">
+                    <ul><li>The column value display the flex items verticallyr.</li></ul>
+                </div>
+                
+                <div class="box2b">
+                    <div class="box1  text">1</div>
+                    <div class="box2 text">2</div>
+                    <div class="box3 text">3</div>
+                    <div class="box4 text">4</div>
+                    <div class="box1  text">5</div>
+                    <div class="box2 text">6</div>
+                    <div class="box3 text">7</div>
+                    <div class="box4 text">8</div>
+                    <div class="box1  text">9</div>
+                    <div class="box2 text">10</div>
+                    <div class="box3 text">11</div>
+                    <div class="box4 text">12</div>
+                    <div class="box1  text">13</div>
+                
+                </div></div>
+
+                 <div class="box1c">
+                <h1>Display:Flex,Flex-Direction:row-reverse</h1>
+                <div class="font1">
+                    <ul><li>The row-reverse value display the flex items verticallyr.</li></ul>
+                </div>
+                
+                <div class="box2d">
+                    <div class="box1  text">1</div>
+                    <div class="box2 text">2</div>
+                    <div class="box3 text">3</div>
+                    <div class="box4 text">4</div>
+                    <div class="box1  text">5</div>
+                    <div class="box2 text">6</div>
+                    <div class="box3 text">7</div>
+                    <div class="box4 text">8</div>
+                    <div class="box1  text">9</div>
+                    <div class="box2 text">10</div>
+                    <div class="box3 text">11</div>
+                    <div class="box4 text">12</div>
+                    <div class="box1  text">13</div>
+                
+                </div></div>
+
+                 <div class="box1e">
+                <h1>Display:Flex,Flex-Direction:column-reverse</h1>
+                <div class="font1">
+                    <ul>
+                             <li>The column-reverse value display the flex items vertically.</li>
+                    </ul>
+                </div>
+           
+                <div class="box2f">
+                    <div class="box1  text">1</div>
+                    <div class="box2 text">2</div>
+                    <div class="box3 text">3</div>
+                    <div class="box4 text">4</div>
+                    <div class="box1  text">5</div>
+                    <div class="box2 text">6</div>
+                    <div class="box3 text">7</div>
+                    <div class="box4 text">8</div>
+                    <div class="box1  text">9</div>
+                    <div class="box2 text">10</div>
+                    <div class="box3 text">11</div>
+                    <div class="box4 text">12</div>
+                    <div class="box1  text">13</div>
+                
+                </div></div>
+                <div class="boxg">
+                <h1>Display:flex,Flex-flow</h1>
+                <div class="font1">
+                    <ul>
+                     <li>The flex-flow Property specifies The display-direction of flex items in the flex container.</li>
+                    <li>the flex-flow property can have one of the following values;</li> </ul>
+                  <ul>  <li>row-wrap</li>
+                    <li>row-wrap-reverse</li>
+                    <li>row-nowrap</li>
+                    <li>column-wrap</li>
+                    <li>column-wrap-reverse</li>
+                    <li>column-reverse</li></ul> 
+                </div>
+                
+             <h1>Display:flex,Flex-Flow :row wrap</h1> 
+            <div class="font1">
+                 <ul>
+             <li>The css property flex-flow: row-wrap: is a shorthand for setting both  the flex-flow and flex-direction properties on a flex container.</li></ul>
+            </div>
+                <div class="boxh">
+                    <div class="box1 text">1</div>
+                    <div class="box2 text">2</div>
+                    <div class="box3 text">3</div>
+                    <div class="box4 text">4</div>
+                    <div class="box1 text">5</div>
+                    <div class="box2 text">6</div>
+                    <div class="box3 text">7</div>
+                    <div class="box4 text">8</div>
+                    <div class="box1 text">9</div>
+                    <div class="box2 text">10</div>
+                    <div class="box3 text">11</div>
+                    <div class="box4 text">12</div>
+                    <div class="box1 text">13</div>
+                    <div class="box3 text">14</div>
+                    <div class="box4 text">15</div>
+                    <div class="box1 text">16</div>
+                </div>
+            </div>
+
+            <div class="box1i">
+             <h1>Display:flex,Flex-Flow :row wrap-reverse:</h1> 
+            <div class="font1">
+                 <ul>
+             <li> flex-flow: row-wrap-reverse: is used to arrange flex container items horizontally(left and right) and when they  a shorthand for setting both on the currern line lnsted of below.</li></ul>
+            </div>
+                <div class="box1j">
+                    <div class="box1 text">1</div>
+                    <div class="box2 text">2</div>
+                    <div class="box3 text">3</div>
+                    <div class="box4 text">4</div>
+                    <div class="box1 text">5</div>
+                    <div class="box2 text">6</div>
+                    <div class="box3 text">7</div>
+                    <div class="box4 text">8</div>
+                    <div class="box1 text">9</div>
+                    <div class="box2 text">10</div>
+                    <div class="box3 text">11</div>
+                    <div class="box4 text">12</div>
+                    <div class="box1 text">13</div>
+                    <div class="box3 text">14</div>
+                    <div class="box4 text">15</div>
+                    <div class="box1 text">16</div>
+                </div>
+            </div>
+
+            <div class="box2i">
+             <h1>Display:flex,Flex-Flow :row nowrap:</h1> 
+            <div class="font1">
+                 <ul>
+             <li> flex-flow: row-wrap-reverse: is used to arrange flex container items horizontally(left and right) and when they  a shorthand for setting both on the currern line lnsted of below.</li></ul>
+            </div>
+                <div class="box2j">
+                    <div class="box1 text">1</div>
+                    <div class="box2 text">2</div>
+                    <div class="box3 text">3</div>
+                    <div class="box4 text">4</div>
+                    <div class="box1 text">5</div>
+                    <div class="box2 text">6</div>
+                    <div class="box3 text">7</div>
+                    <div class="box4 text">8</div>
+                    <div class="box1 text">9</div>
+                    <div class="box2 text">10</div>
+                    <div class="box3 text">11</div>
+                    <div class="box4 text">12</div>
+                    <div class="box1 text">13</div>
+                    <div class="box3 text">14</div>
+                    <div class="box4 text">15</div>
+                    <div class="box1 text">16</div>
+                </div>
+            </div>
+
+         <div class="box3i">
+             <h1>Display:flex,Flex-Flow :column wrap:</h1> 
+             <div class="font1">
+                <ul>
+             <li> flex-flow: row-wrap-reverse: is used to arrange flex container items horizontally(left and right) and when they  a shorthand for setting both on the currern line lnsted of below.</li></ul>
+             </div>
+                <div class="box3j">
+                    <div class="box1 text">1</div>
+                    <div class="box2 text">2</div>
+                    <div class="box3 text">3</div>
+                    <div class="box4 text">4</div>
+                    <div class="box1 text">5</div>
+                    <div class="box2 text">6</div>
+                    <div class="box3 text">7</div>
+                    <div class="box4 text">8</div>
+                    <div class="box1 text">9</div>
+                    <div class="box2 text">10</div>
+                    <div class="box3 text">11</div>
+                    <div class="box4 text">12</div>
+                    <div class="box1 text">13</div>
+                    <div class="box3 text">14</div>
+                    <div class="box4 text">15</div>
+                    <div class="box1 text">16</div>
+                </div>
+            </div>
+
+             <div class="box4i">
+             <h1>Display:flex,Flex-Flow :column wrap-reverse:</h1> 
+             <div class="font1"><ul>
+             <li> flex-flow: row-wrap-reverse: is used to arrange flex container items horizontally(left and right) and when they  a shorthand for setting both on the currern line lnsted of below.</li></ul></div>
+             
+                <div class="box4j">
+                    <div class="box1 text">1</div>
+                    <div class="box2 text">2</div>
+                    <div class="box3 text">3</div>
+                    <div class="box4 text">4</div>
+                    <div class="box1 text">5</div>
+                    <div class="box2 text">6</div>
+                    <div class="box3 text">7</div>
+                    <div class="box4 text">8</div>
+                    <div class="box1 text">9</div>
+                    <div class="box2 text">10</div>
+                    <div class="box3 text">11</div>
+                    <div class="box4 text">12</div>
+                    <div class="box1 text">13</div>
+                    <div class="box3 text">14</div>
+                    <div class="box4 text">15</div>
+                    <div class="box1 text">16</div>
+                </div>
+            </div>
+
+            <div class="box5i">
+             <h1>Display:flex,Flex-Flow :column nowrap:</h1> 
+             <div class="font1">
+                <ul>
+             <li> flex-flow: row-wrap-reverse: is used to arrange flex container items horizontally(left and right) and when they  a shorthand for setting both on the currern line lnsted of below.</li></ul>
+             </div>
+             
+                <div class="box5j">
+                    <div class="box1 text">1</div>
+                    <div class="box2 text">2</div>
+                    <div class="box3 text">3</div>
+                    <div class="box4 text">4</div>
+                    <div class="box1 text">5</div>
+                    <div class="box2 text">6</div>
+                    <div class="box3 text">7</div>
+                   
+                </div>
+            </div>
+
+
+    </div>
+
+</body>
+</html>
